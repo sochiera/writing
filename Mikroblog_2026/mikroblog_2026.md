@@ -1,5 +1,9 @@
 # Mikroblog 2026
 
+## 7 grudnia 2026
+
+> „Czy naprawdę bardziej prawdopodobne jest to, że miliony rodziców na całym świecie, niezależnie od narodowości, poglądów i języka, co roku uczestniczą w doskonale skoordynowanym globalnym spisku, którego celem jest przekonanie dzieci o istnieniu Świętego Mikołaja, niż to, że Święty Mikołaj po prostu istnieje?”
+
 ## 21 października 2026
 
 Dowiedziałem się, że szkoła, w której moja córka ma zajęcia pozalekcyjne, ma teraz nowe przepisy. Pani otwiera drzwi o konkretnej godzinie i wszystkie dzieci wchodzą naraz same. Potem zamyka drzwi i nie wpuszcza rodziców ani nikogo do środka.
