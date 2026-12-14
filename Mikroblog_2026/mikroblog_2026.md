@@ -1,5 +1,17 @@
 # Mikroblog 2026
 
+## 14 grudnia 2026
+
+**Po chleb, nie po alkohol**
+
+W radiu usłyszałem dziś, że politycy z różnych ugrupowań są zgodni co do pomysłu zakazania sprzedaży „małpek”, czyli alkoholu w małych butelkach. Dobrze było dla odmiany usłyszeć, że potrafią się w jakiejś sprawie dogadać, zamiast przerzucać się oskarżeniami.
+
+Moim zdaniem sam zakaz sprzedaży małpek to za mało. Chciałbym, żeby alkohol na wynos można było kupić tylko w sklepach z zezwoleniem, które sprzedają wyłącznie alkohol. Kto nie chce do takiego sklepu wchodzić, nie musiałby tam zaglądać po chleb czy mleko. Dziś trudno zrobić zwykłe zakupy, nie mijając półki z alkoholem. Dla kogoś, kto zmaga się z uzależnieniem, możliwość ominięcia tej półki może mieć znaczenie.
+
+Podobnie myślę o papierosach. W Dino zwróciłem uwagę, że kiedy kasjer otwiera kasę, odsłania też szafkę z papierosami. Widziałem, że działo się tak również wtedy, gdy przy kasie stało dziecko. Zapytałem o to i usłyszałem od kasjerów, że takie mają instrukcje. Nie mam pretensji do kasjerów. Uważam, że wyroby tytoniowe powinny być schowane i pokazywane tylko na wyraźną prośbę dorosłego klienta.
+
+Ani osobny sklep, ani zamknięta szafka nie rozwiążą problemu uzależnienia. Ale po co komuś, kto próbuje nie pić albo nie palić, utrudniać nawet zwykłe zakupy?
+
 ## 7 grudnia 2026
 
 > „Czy naprawdę bardziej prawdopodobne jest to, że miliony rodziców na całym świecie, niezależnie od narodowości, poglądów i języka, co roku uczestniczą w doskonale skoordynowanym globalnym spisku, którego celem jest przekonanie dzieci o istnieniu Świętego Mikołaja, niż to, że Święty Mikołaj po prostu istnieje?”
