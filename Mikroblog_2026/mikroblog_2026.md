@@ -1,5 +1,17 @@
 # Mikroblog 2026
 
+## 17 grudnia 2026
+
+**Surowsza kara nie naprawi przejazdu**
+
+Od 21 listopada za wjazd na przejazd kolejowy na czerwonym świetle można stracić prawo jazdy na trzy miesiące. A ja właśnie od kilkunastu minut stoję przed zamkniętym szlabanem i myślę o tym, czego ta kara nie zmieni.
+
+Kiedy po raz kolejny stoisz kwadrans przed rogatkami i spóźniasz się do pracy, następnym razem łatwo pomyśleć: „Dopiero się zapaliło, jeszcze zdążę”. To nie jest usprawiedliwienie. Czerwone znaczy stój, nawet jeśli szlaban jeszcze się nie opuszcza. Ale jeśli chcemy, żeby mniej ludzi ryzykowało, warto zapytać, skąd bierze się ta pokusa, zamiast zakładać, że kierowcy po prostu mają przepisy gdzieś.
+
+Nie wiem, dlaczego akurat ten przejazd jest dziś tak długo zamknięty. Chciałbym jednak, żeby zarządcy sprawdzali, gdzie rogatki pozostają zamknięte dłużej, niż wymaga tego bezpieczeństwo, i usuwali przyczyny. Jeśli to awaria, naprawmy ją. Jeśli da się lepiej ustawić sygnalizację, zróbmy to.
+
+Surowsza kara może kogoś powstrzymać, ale nie skróci ani jednego zbędnego postoju. Wolałbym, żeby państwo nie tylko podnosiło koszt łamania przepisów, ale też ułatwiało ich przestrzeganie.
+
 ## 14 grudnia 2026
 
 **Po chleb, nie po alkohol**
