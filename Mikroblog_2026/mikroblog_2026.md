@@ -1,5 +1,19 @@
 # Mikroblog 2026
 
+## 19 grudnia 2026
+
+### O czym wolno było mówić pani Izabeli z Torunia?
+
+W sprawie pani Izabeli z Torunia można pytać o sposób zatrzymania i o to, czy naprawdę musiała stawiać się na komisariacie trzy razy w tygodniu. Mnie jednak najbardziej bulwersuje zakaz publicznego wypowiadania się, także w mediach społecznościowych, o okolicznościach dotyczących czynów, których dotyczyło postępowanie. Sprawa dotyczyła wpisu skierowanego do Jerzego Owsiaka. ([gov.pl](https://www.gov.pl/web/po-torun/grozba-wobec-prezesa-fundacji-wielka-orkiestra-swiatecznej-pomocy))
+
+Nie trzeba bronić tego wpisu, żeby zapytać, po co prokuratura nakładała taki zakaz i jak szeroko miał on działać. Czy pani Izabela mogła publicznie opowiedzieć o samym zatrzymaniu i o tym, jak została potraktowana? To ważne rozróżnienie. Czym innym jest chronić człowieka przed groźbami, a czym innym ograniczać osobie podejrzanej możliwość przedstawienia własnej wersji wydarzeń.
+
+W tej sprawie widać, co może dać zabranie głosu. Adwokatka pani Izabeli relacjonuje, że dowiedziała się o jej sprawie z reportażu, w którym pani Izabela opowiedziała swoją historię. Tego samego dnia zaproponowała jej bezpłatną pomoc prawną. Ilu osobom w podobnej sytuacji zabrakło takiej szansy? Jak często prokuratura sięga po podobne zakazy i jak uzasadnia ich zakres? ([ordoiuris.pl](https://ordoiuris.pl/komentarz/zaszczuta-przez-panstwo-i-celebryte-prawda-o-procesie-pani-izabeli-z-torunia/))
+
+Prokuratura podała 17 grudnia 2026 r., że jej ustalenia nie wskazują na związek między samobójstwem pani Izabeli a postępowaniem karnym prowadzonym przeciwko niej. To osobna kwestia. Nadal warto zapytać, czy zakaz był potrzebny i proporcjonalny. ([gov.pl](https://www.gov.pl/web/po-torun/informacja-o-ustaleniach-postepowania-w-sprawie-smierci-izabeli-m))
+
+W państwie prawa obywatel powinien mieć możliwość publicznego powiedzenia, jak potraktowały go organy państwa. Jeśli państwo chce tę możliwość ograniczyć, to ono powinno wyjaśnić, dlaczego jest to konieczne.
+
 ## 17 grudnia 2026
 
 **Surowsza kara nie naprawi przejazdu**
