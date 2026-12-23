@@ -1,5 +1,13 @@
 # Mikroblog 2026
 
+## 23 grudnia 2026
+
+Co prawda AI slop, ale życzę Wam wszystkiego najlepszego!
+
+![Trzej wojownicy w zbrojach przynoszą małemu Jezusowi czekany przewiązane czerwonymi kokardami.](/img/czekany-2026.webp)
+
+Tak jak te „czekany od patryjarchów” skłaniają nas do zastanowienia się nad tym, co właściwie śpiewamy w kolędzie, tak życzę każdemu z Was, żeby mógł nie tylko zrozumieć, ale i przyjąć do serca prawdziwe znaczenie świąt, które obchodzimy.
+
 ## 19 grudnia 2026
 
 ### O czym wolno było mówić pani Izabeli z Torunia?
